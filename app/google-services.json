@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616586007464",
+    "project_id": "videoshort-ae3f9",
+    "storage_bucket": "videoshort-ae3f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616586007464:android:e0722741f326271c9d439d",
+        "android_client_info": {
+          "package_name": "com.example.videoshort_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBItnTlXDGitzzAuzgQ7Lo_N7GFtk4cdL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
